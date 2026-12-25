@@ -7,11 +7,15 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <proto>https:</proto>
+        <sep>/</sep>
+        <host>repo.papermc.io</host>
+        <path>repository/maven-public/</path>
     </properties>
     <repositories>
         <repository>
             <id>papermc</id>
-            <url>https&#58;https://papermc.io</url>
+            <url>${proto}${sep}${sep}${host}${sep}${path}</url>
         </repository>
     </repositories>
     <dependencies>
