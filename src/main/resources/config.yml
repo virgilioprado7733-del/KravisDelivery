@@ -1,0 +1,31 @@
+api-url: "https://lovable.cloud"
+token: "KravisMC_Entrega_2026_Segura99"
+poll-seconds: 5
+
+commands-permanent:
+  vip:
+    - "lp user {nick} parent set vip"
+    - "kit vip {nick}"
+  esmeralda:
+    - "lp user {nick} parent set esmeralda"
+    - "kit esmeralda {nick}"
+  ultra:
+    - "lp user {nick} parent set ultra"
+    - "kit ultra {nick}"
+  kravis:
+    - "lp user {nick} parent set kravis"
+    - "kit kravis {nick}"
+
+commands-30d:
+  vip:
+    - "lp user {nick} parent addtemp vip 30d"
+    - "kit vip {nick}"
+  esmeralda:
+    - "lp user {nick} parent addtemp esmeralda 30d"
+    - "kit esmeralda {nick}"
+  ultra:
+    - "lp user {nick} parent addtemp ultra 30d"
+    - "kit ultra {nick}"
+  kravis:
+    - "lp user {nick} parent addtemp kravis 30d"
+    - "kit kravis {nick}"
