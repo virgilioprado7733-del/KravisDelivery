@@ -1,6 +1,4 @@
-<project xmlns="http://apache.org"
-         xmlns:xsi="http://w3.org"
-         xsi:schemaLocation="http://apache.org http://apache.org">
+<project>
     <modelVersion>4.0.0</modelVersion>
     <groupId>br.com.kravismc</groupId>
     <artifactId>KravisDelivery</artifactId>
@@ -13,7 +11,7 @@
     <repositories>
         <repository>
             <id>papermc</id>
-            <url>https://papermc.io</url>
+            <url>repo.papermc.io/repository/maven-public/</url>
         </repository>
     </repositories>
     <dependencies>
