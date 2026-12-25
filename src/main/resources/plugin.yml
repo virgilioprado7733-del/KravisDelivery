@@ -1,0 +1,6 @@
+name: KravisDelivery
+version: 1.0.0
+main: br.com.kravismc.delivery.KravisDeliveryPlugin
+api-version: '1.21'
+author: KravisMC
+description: Entrega automatica de VIPs e Kits via InfinitePay
