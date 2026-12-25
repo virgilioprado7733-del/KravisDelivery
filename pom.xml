@@ -11,9 +11,7 @@
     <repositories>
         <repository>
             <id>papermc</id>
-            <url>
-https://
-repo.papermc.io/repository/maven-public/</url>
+            <url>https&#58;https://papermc.io</url>
         </repository>
     </repositories>
     <dependencies>
