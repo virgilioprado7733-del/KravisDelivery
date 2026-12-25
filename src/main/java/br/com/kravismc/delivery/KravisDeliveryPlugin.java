@@ -114,7 +114,7 @@ public final class KravisDeliveryPlugin extends JavaPlugin {
         ackPayload.addProperty("success", success);
 
         try {
-            HttpRequest request = new HttpRequest.Builder()
+            HttpRequest request = HttpRequest.newBuilder()
                     .uri(URI.create(apiUrl + "/api/public/minecraft/ack"))
                     .timeout(Duration.ofSeconds(15))
                     .header("Content-Type", "application/json")
